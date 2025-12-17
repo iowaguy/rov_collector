@@ -1,5 +1,5 @@
 requests-cache==1.2.1
-matplotlib==3.9.2
+matplotlib==3.10.5
 platformdirs==4.3.6
 tqdm==4.67.0
 

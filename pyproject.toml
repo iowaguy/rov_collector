@@ -37,7 +37,7 @@ classifiers = [
 requires-python = ">=3.10"
 dependencies = [
     "platformdirs==4.3.6",
-    "matplotlib==3.9.2",
+    "matplotlib==3.10.5",
     "requests-cache==1.2.1",
     "tqdm==4.67.0",
 ]
